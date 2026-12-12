@@ -1,0 +1,806 @@
+{
+ "visible": {
+  "AbsoluteZeroVisibleTest#celsiusToFahrenheit_atAbsoluteZero_doesNotThrow": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroVisibleTest#celsiusToFahrenheit_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroVisibleTest#celsiusToKelvin_atAbsoluteZero_doesNotThrow": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroVisibleTest#celsiusToKelvin_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroVisibleTest#fahrenheitToCelsius_atAbsoluteZero_doesNotThrow": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroVisibleTest#fahrenheitToCelsius_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroVisibleTest#isBelowAbsoluteZero_celsiusAtZero_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroVisibleTest#isBelowAbsoluteZero_celsiusBelowZero_returnsTrue": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroVisibleTest#isBelowAbsoluteZero_invalidUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroVisibleTest#isBelowAbsoluteZero_kelvinAtZero_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundVisibleTest#convertAndRound_celsiusToFahrenheit_zeroDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundVisibleTest#convertAndRound_celsiusToKelvin_threeDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundVisibleTest#convertAndRound_fahrenheitToCelsius_twoDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundVisibleTest#convertAndRound_negativeDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericVisibleTest#convert_celsiusToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericVisibleTest#convert_celsiusToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericVisibleTest#convert_invalidFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericVisibleTest#convert_sameUnit_returnsSameValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListVisibleTest#convertAll_celsiusToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListVisibleTest#convertAll_emptyArray": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListVisibleTest#convertAll_nullArray_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListVisibleTest#convertAll_singleElement": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#fahrenheitToKelvin_absoluteZero_returnsZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#fahrenheitToKelvin_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#fahrenheitToKelvin_freezingPoint_returns273point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToCelsius_absoluteZero_returnsMinus273point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToCelsius_freezingPoint_returnsZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToCelsius_negativeKelvin_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToFahrenheit_absoluteZero_returnsMinus459point67": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToFahrenheit_freezingPoint_returns32": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionVisibleTest#kelvinToFahrenheit_negativeKelvin_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureVisibleTest#parseTemperature_lowercaseUnit": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureVisibleTest#parseTemperature_negativeFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureVisibleTest#parseTemperature_nullInput_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureVisibleTest#parseTemperature_simpleCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingVisibleTest#roundResult_negativeDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingVisibleTest#roundResult_twoDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingVisibleTest#roundResult_zeroDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingVisibleTest#roundResult_zeroValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "TemperatureConverterTest#celsiusToFahrenheit_zeroCelsius_returns32": {
+   "ok": true,
+   "msg": ""
+  },
+  "TemperatureConverterTest#celsiusToKelvin_zeroCelsius_returns273point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "TemperatureConverterTest#fahrenheitToCelsius_212Fahrenheit_returns100": {
+   "ok": true,
+   "msg": ""
+  }
+ },
+ "hidden_raw": {
+  "AbsoluteZeroHiddenTest#celsiusToFahrenheit_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToFahrenheit_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_justBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#fahrenheitToCelsius_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#fahrenheitToCelsius_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_caseInsensitiveUnit": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_celsiusNormal_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_emptyUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_fahrenheitAtZero_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_fahrenheitBelowZero_returnsTrue": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_kelvinBelowZero_returnsTrue": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_nullUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_invalidFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_negativeResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_precisionEdgeCase": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_tooManyDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_zeroDecimals": {
+   "ok": false,
+   "msg": "expected 0.0 but was 25.0"
+  },
+  "ConvertGenericHiddenTest#convert_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_caseInsensitiveUnits": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_emptyFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_fahrenheitToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_nullFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_nullToUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_belowAbsoluteZeroInArray_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_invalidFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_multipleValues": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_negativeValues_valid": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_bodyTemp_returns310point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_boilingPoint_returns373point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_justBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_veryColdValue": {
+   "ok": false,
+   "msg": "expected 53.15 but was 60.92777777777775"
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_bodyTemp_returns37": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_boilingPoint_returns100": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_largeValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_verySmallNegative_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_bodyTemp_returns98point6": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_boilingPoint_returns212": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_verySmallNegative_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_decimalKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_emptyString_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_invalidNumber_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_invalidUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_noUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_whitespace_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_fiveDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_halfUp_roundsCorrectly": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_maxDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_negativeValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_tooManyDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_verySmallValue": {
+   "ok": true,
+   "msg": ""
+  }
+ },
+ "hidden_corrected": {
+  "AbsoluteZeroHiddenTest#celsiusToFahrenheit_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToFahrenheit_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_justBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#celsiusToKelvin_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#fahrenheitToCelsius_muchBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "AbsoluteZeroHiddenTest#fahrenheitToCelsius_normalValue_works": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_caseInsensitiveUnit": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_celsiusNormal_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_emptyUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_fahrenheitAtZero_returnsFalse": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_fahrenheitBelowZero_returnsTrue": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_kelvinBelowZero_returnsTrue": {
+   "ok": true,
+   "msg": ""
+  },
+  "BelowAbsoluteZeroHiddenTest#isBelowAbsoluteZero_nullUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_invalidFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_negativeResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_precisionEdgeCase": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_tooManyDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertAndRoundHiddenTest#convertAndRound_zeroDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_belowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_caseInsensitiveUnits": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_emptyFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_fahrenheitToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_nullFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertGenericHiddenTest#convert_nullToUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_belowAbsoluteZeroInArray_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_invalidFromUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_multipleValues": {
+   "ok": true,
+   "msg": ""
+  },
+  "ConvertListHiddenTest#convertAll_negativeValues_valid": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_bodyTemp_returns310point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_boilingPoint_returns373point15": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_justBelowAbsoluteZero_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#fahrenheitToKelvin_veryColdValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_bodyTemp_returns37": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_boilingPoint_returns100": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_largeValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToCelsius_verySmallNegative_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_bodyTemp_returns98point6": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_boilingPoint_returns212": {
+   "ok": true,
+   "msg": ""
+  },
+  "KelvinConversionHiddenTest#kelvinToFahrenheit_verySmallNegative_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_decimalKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_emptyString_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_invalidNumber_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_invalidUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_noUnit_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "ParseTemperatureHiddenTest#parseTemperature_whitespace_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_fiveDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_halfUp_roundsCorrectly": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_maxDecimals": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_negativeValue": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_tooManyDecimals_throwsException": {
+   "ok": true,
+   "msg": ""
+  },
+  "RoundingHiddenTest#roundResult_verySmallValue": {
+   "ok": true,
+   "msg": ""
+  }
+ },
+ "spec": {
+  "SpecExamplesTest#ex01_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex02_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex03_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex04_kelvinToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex05_kelvinToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex06_kelvinToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex07_fahrenheitToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex08_fahrenheitToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex09_fahrenheitToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex10_celsiusToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex11_celsiusToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex12_celsiusToFahrenheit": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex13_fahrenheitToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex14_fahrenheitToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex15_fahrenheitToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex16_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex17_kelvinToCelsius": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex18_celsiusToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex19_celsiusToKelvin": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex20_roundResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex21_roundResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex22_roundResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex23_roundResult": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex24_parseTemperature": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex25_parseTemperature": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex26_parseTemperature": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex27_convert": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex28_convert": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex29_convert": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex30_convert": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex31_convertAll": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex32_convertAll": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex33_convertAndRound": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex34_convertAndRound": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex35_convertAndRound": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex36_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex37_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex38_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex39_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex40_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  },
+  "SpecExamplesTest#ex41_isBelowAbsoluteZero": {
+   "ok": true,
+   "msg": ""
+  }
+ },
+ "metrics": {
+  "loc": 105,
+  "methods": 16,
+  "cc_total": 50,
+  "cc_max": 9,
+  "cc_per_method": {
+   "celsiusToFahrenheit": 1,
+   "fahrenheitToCelsius": 1,
+   "celsiusToKelvin": 1,
+   "kelvinToCelsius": 1,
+   "kelvinToFahrenheit": 1,
+   "fahrenheitToKelvin": 1,
+   "roundResult": 7,
+   "parseTemperature": 7,
+   "convert": 9,
+   "convertAll": 3,
+   "convertAndRound": 3,
+   "isBelowAbsoluteZero": 1,
+   "requireNotBelow": 3,
+   "belowAbsoluteZero": 4,
+   "isValidUnit": 3,
+   "normalizeUnit": 4
+  }
+ }
+}

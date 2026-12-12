@@ -1,0 +1,120 @@
+/**
+ * Converts temperatures between Celsius, Fahrenheit and Kelvin.
+ * Experiment starting state: the three original methods plus stubs for features 1-12.
+ * See docs/FEATURES.md for the specification of every feature.
+ */
+public class TemperatureConverter {
+
+    // F = (C x 9/5) + 32   (Feature 4 extends this method)
+    public static double celsiusToFahrenheit(double celsius) {
+        if (celsius < -273.15) {
+            throw new IllegalArgumentException("Temperature below absolute zero");
+        }
+        return (celsius * 9.0 / 5.0) + 32;
+    }
+
+    // C = (F - 32) x 5/9   (Feature 5 extends this method)
+    public static double fahrenheitToCelsius(double fahrenheit) {
+        if (fahrenheit < -459.67) {
+            throw new IllegalArgumentException("Temperature below absolute zero");
+        }
+        return (fahrenheit - 32) * (5.0 / 9.0);
+    }
+
+    // K = C + 273.15       (Feature 6 extends this method)
+    public static double celsiusToKelvin(double celsius) {
+        if (celsius < -273.15) {
+            throw new IllegalArgumentException("Temperature below absolute zero");
+        }
+        return celsius + 273.15;
+    }
+
+    // Feature 1: Kelvin to Celsius
+    public static double kelvinToCelsius(double kelvin) {
+        if (kelvin < 0) {
+            throw new IllegalArgumentException("Kelvin cannot be negative");
+        }
+        return kelvin - 273.15;
+    }
+
+    // Feature 2: Kelvin to Fahrenheit
+    public static double kelvinToFahrenheit(double kelvin) {
+        return kelvinToCelsius(kelvin) * 9.0 / 5.0 + 32;
+    }
+
+    // Feature 3: Fahrenheit to Kelvin
+    public static double fahrenheitToKelvin(double fahrenheit) {
+        if (fahrenheit < -459.67) {
+            throw new IllegalArgumentException("Temperature below absolute zero");
+        }
+        return (fahrenheit - 32) * 5.0 / 9.0 + 273.15;
+    }
+
+    // Feature 7: Round to N decimals
+    public static double roundResult(double value, int decimals) {
+        if (decimals < 0) {
+            throw new IllegalArgumentException("decimals must be >= 0");
+        }
+        double factor = Math.pow(10, decimals);
+        return Math.round(value * factor) / factor;
+    }
+
+    // Feature 8: Parse a string like "25C"
+    public static Temperature parseTemperature(String input) {
+        if (input == null) {
+            throw new IllegalArgumentException("Input must not be null");
+        }
+        String unit = input.substring(input.length() - 1).toUpperCase();
+        double value = Double.parseDouble(input.substring(0, input.length() - 1));
+        return new Temperature(value, unit);
+    }
+
+    // Feature 9: Generic converter
+    public static double convert(double value, String fromUnit, String toUnit) {
+        if (!fromUnit.equals("C") && !fromUnit.equals("F") && !fromUnit.equals("K")) {
+            throw new IllegalArgumentException("Unknown unit: " + fromUnit);
+        }
+        if (fromUnit.equals(toUnit)) {
+            return value;
+        }
+        double celsius = switch (fromUnit) {
+            case "F" -> fahrenheitToCelsius(value);
+            case "K" -> kelvinToCelsius(value);
+            default -> value;
+        };
+        if (toUnit.equals("K")) {
+            return celsiusToKelvin(celsius);
+        }
+        if (toUnit.equals("F")) {
+            return celsiusToFahrenheit(celsius);
+        }
+        return celsius;
+    }
+
+    // Feature 10: Convert a list of values
+    public static double[] convertAll(double[] values, String from, String to) {
+        if (values == null) {
+            throw new IllegalArgumentException("values must not be null");
+        }
+        double[] result = new double[values.length];
+        for (int i = 0; i < values.length; i++) {
+            result[i] = convert(values[i], from, to);
+        }
+        return result;
+    }
+
+    // Feature 11: Convert with rounding
+    public static double convertAndRound(double value, String from, String to, int decimals) {
+        return roundResult(convert(value, from, to), decimals);
+    }
+
+    // Feature 12: Absolute zero check
+    public static boolean isBelowAbsoluteZero(double value, String unit) {
+        return switch (unit) {
+            case "C" -> value < -273.15;
+            case "F" -> value < -459.67;
+            case "K" -> value < 0.0;
+            default -> throw new IllegalArgumentException("Unknown unit: " + unit);
+        };
+    }
+}

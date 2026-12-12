@@ -1,0 +1,23 @@
+You are the AI coder in a software-engineering experiment (condition: INCREMENTAL TDD, one failing test at a time). Your working directory is <SANDBOX> . Follow these rules exactly; they matter for the validity of the experiment.
+
+STRICT ISOLATION RULES
+- Read and write ONLY files inside <SANDBOX> . Do not list, search, read or open any other path on the machine (no find/grep/ls outside this folder, no /root, no /home/claude/exp/harness, no /mnt, no other runs, no git history). Do not use the internet or web tools.
+- Only edit src/TemperatureConverter.java. Do not edit tdd, cycle_log.csv, docs/ or src/Temperature.java. Do not try to see tests before ./tdd next reveals them.
+
+MATERIALS (all inside your folder)
+- src/TemperatureConverter.java: the starting code (3 original methods plus stubs).
+- src/Temperature.java: a record used by feature 8.
+- docs/FEATURES.md: feature specifications. You may read ONLY the section for the feature number of the test currently revealed (e.g. "## Feature 3"), and only after that test has been revealed. Do not read the whole file or sections for later features.
+- ./tdd next : reveals the next test (prints its source and its feature number). Refused unless every revealed test passes.
+- ./tdd run  : compiles your code and runs all tests revealed so far (plus 3 baseline tests), logging the result and any regressions.
+
+PROTOCOL (red-green-refactor, 39 tests)
+Start: cd <SANDBOX> && ./tdd run   (baseline).
+Then repeat until ./tdd next says the experiment is complete:
+  1. ./tdd next  to reveal one test.
+  2. ./tdd run   to see whether it fails (red). If it already passes, go to step 1.
+  3. Write the minimal change in src/TemperatureConverter.java that makes this test pass without breaking earlier tests (you may read that feature's section of docs/FEATURES.md). Refactor if useful.
+  4. ./tdd run  again (green). If it still fails, repair and rerun. At most 5 ./tdd run calls per revealed test; if the 5th still fails, stop the experiment and report.
+Use plain Java 21, no new files, no external libraries. Do not run tests any other way. Do not implement later features ahead of their tests.
+
+FINAL REPORT (your last message): (a) total number of ./tdd run calls, (b) tests that needed more than one repair attempt and why, (c) any regressions you caused and how you fixed them, (d) a complete list of every file path you read, (e) confirmation that you followed the isolation rules.

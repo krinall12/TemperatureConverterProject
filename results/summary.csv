@@ -1,0 +1,7 @@
+run,condition,test_runs,compile_failures,regressions,visible,hidden_raw,hidden_corrected,spec,loc,methods,cc_total,cc_max,tokens,tool_uses,duration_s,notes
+bulk_1,bulk,1,0,0,42/42,53/55,55/55,41/41,106,18,46,8,72421,4,43.6,initial_pass=42/42
+bulk_2,bulk,1,0,0,42/42,53/55,55/55,41/41,105,16,50,9,72772,4,46.1,initial_pass=42/42
+bulk_3,bulk,1,0,0,42/42,53/55,55/55,41/41,101,15,47,9,72548,4,46.1,initial_pass=42/42
+incremental_1,incremental,60,0,0,42/42,43/55,45/55,41/41,64,14,32,4,87565,74,274.4,red=20;already_green=19;extra_repair_runs=0
+incremental_2,incremental,61,0,0,42/42,43/55,45/55,41/41,64,14,32,4,88088,76,296.2,red=21;already_green=18;extra_repair_runs=0
+incremental_3,incremental,63,0,0,42/42,43/55,45/55,41/41,65,12,32,9,89811,80,304.6,red=23;already_green=16;extra_repair_runs=0

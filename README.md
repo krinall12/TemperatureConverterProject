@@ -59,7 +59,7 @@ See [`docs/FEATURES.md`](docs/FEATURES.md) for detailed specs of all 12 features
 |-----------|---------|
 | `src/main/java/` | Source code with method stubs |
 | `src/test/java/visible/` | Visible tests (3–4 per feature) |
-| `hidden-tests/` | Hidden tests (4–6 per feature, not on build path) |
+| `hidden-tests/` | Hidden tests (4–6 per feature, not on build path; published after the experiment) |
 | `reference-solution/` | Complete reference implementation |
 | `scripts/` | Run and validation scripts |
 | `results/` | CSV templates for tracking results |
@@ -122,3 +122,25 @@ Use `results/cycle_log.csv` to record each TDD cycle:
 - `results/cycle_log.csv` — Template for tracking TDD cycles
 - `pom.xml` — Updated with JaCoCo plugin
 - `README.md` — This file
+
+## Experiment and Results (final submission)
+
+The full experiment (6 AI sessions: 3 bulk and 3 incremental TDD) is in [`experiment/`](experiment/README.md). Results are in [`results/`](results/).
+
+| Measure (mean of 3 runs) | Bulk | Incremental TDD |
+|---|---|---|
+| Visible tests passed | 42/42 | 42/42 |
+| Spec-example tests passed | 41/41 | 41/41 |
+| Hidden tests passed (raw suite) | 53/55 | 43/55 |
+| Hidden tests passed (corrected suite) | **55/55 (100%)** | **45/55 (81.8%)** |
+| Test runs per session | 1 | 61.3 |
+| Regressions | 0 | 0 |
+| Wall-clock time per session | 45 s | 292 s |
+
+Reproduce all scores with:
+
+```bash
+bash experiment/score_all.sh
+```
+
+Environment used: OpenJDK 21.0.13, Python 3.13, Ubuntu 24.04. AI coder: Claude Opus 5.5.

@@ -1,0 +1,7 @@
+run,condition,subagent_tokens,tool_uses,duration_s
+bulk_1,bulk,72421,4,43.6
+bulk_2,bulk,72772,4,46.1
+bulk_3,bulk,72548,4,46.1
+incremental_1,incremental,87565,74,274.4
+incremental_2,incremental,88088,76,296.2
+incremental_3,incremental,89811,80,304.6

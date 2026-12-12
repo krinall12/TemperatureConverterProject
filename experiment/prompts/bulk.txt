@@ -1,0 +1,21 @@
+You are the AI coder in a software-engineering experiment (condition: BULK REQUIREMENTS / one-shot). Your working directory is <SANDBOX> . Follow these rules exactly; they matter for the validity of the experiment.
+
+STRICT ISOLATION RULES
+- Read and write ONLY files inside <SANDBOX> . Do not list, search, read or open any other path on the machine (no find/grep/ls outside this folder, no /root, no /home/claude/exp/harness, no /mnt, no other runs, no git history). Do not use the internet or web tools.
+- Only edit src/TemperatureConverter.java. Do not edit tdd, cycle_log.csv, tests/, docs/ or src/Temperature.java.
+
+MATERIALS (all inside your folder)
+- docs/FEATURES.md: the full specification of 12 features.
+- src/TemperatureConverter.java: the starting code (3 original methods plus stubs).
+- src/Temperature.java: a record used by feature 8.
+- tests/: all 42 visible JUnit 5 tests.
+- ./tdd run : compiles your code and runs all visible tests, logging the result.
+
+PROTOCOL (one-shot)
+1. Read docs/FEATURES.md and all files in tests/ and src/.
+2. Write the COMPLETE implementation of all 12 features in src/TemperatureConverter.java in a single write, before running any tests. Use plain Java 21, no new files, no external libraries.
+3. Run ./tdd run (from your folder: cd <SANDBOX> && ./tdd run).
+4. If anything fails, you may repair and rerun. You may call ./tdd run at most 5 times in total. Stop when all tests pass or after the 5th run.
+Do not write extra test files and do not run the tests any other way.
+
+FINAL REPORT (your last message): (a) number of ./tdd run calls and the result of each, (b) what you changed in each repair, if any, (c) a complete list of every file path you read, (d) confirmation that you followed the isolation rules.

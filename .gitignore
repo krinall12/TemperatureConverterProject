@@ -1,5 +1,7 @@
 target/
 .idea/
 *.iml
-hidden-tests/
-reference-solution/
+experiment/harness/.build/
+experiment/harness/state/
+experiment/sandboxes/
+__pycache__/
